@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Technical blogs by Deepak Srivastava">
+    <title>Technical Blogs | Deepak Srivastava</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;500;600&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="blogs.css">
+</head>
+<body id="top">
+    <header class="blog-page-header">
+        <a href="index.html" class="blog-home-link"><i class="fas fa-arrow-left"></i>Deepak Srivastava</a>
+        <a href="blogs.html" class="blog-home-link">Technical Blogs</a>
+    </header>
+
+    <main>
+        <!-- List of all blog posts (filled in from blogs.json) -->
+        <section id="blog-list-section">
+            <h2>Technical Blogs</h2>
+            <div id="blog-list"></div>
+        </section>
+
+        <!-- A single blog post (shown when a post is opened) -->
+        <article id="blog-post" style="display: none;">
+            <a href="blogs.html" class="blog-back"><i class="fas fa-arrow-left"></i>All blogs</a>
+            <h1 id="post-title"></h1>
+            <div id="post-meta" class="blog-meta"></div>
+            <div id="post-content" class="blog-content"></div>
+        </article>
+    </main>
+
+    <footer></footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/marked@15.0.12/marked.min.js"></script>
+    <script src="blogs.js"></script>
+</body>
+</html>
