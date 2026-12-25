@@ -501,7 +501,7 @@ strong {
 }
 
 
-.education-item {
+/* .education-item {
     display: grid;
     grid-template-columns: max-content 1fr;
     column-gap: 5px;
@@ -520,7 +520,7 @@ strong {
 
 .experience-details li {
     white-space: nowrap;
-}
+} */
 
 
 
