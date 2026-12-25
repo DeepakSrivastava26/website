@@ -163,7 +163,54 @@
 </section>
 
 
+<section id="field-expeditions">
+    <style>
+        .field-gallery {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 16px;
+            margin-top: 12px;
+        }
+        .field-item {
+            margin: 0;
+            text-align: center;
+        }
+        .field-item img {
+            width: 100%;
+            aspect-ratio: 4 / 3;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+        .field-item figcaption {
+            margin-top: 6px;
+            font-size: 0.9em;
+        }
+        @media (max-width: 700px) {
+            .field-gallery {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
 
+    <h2>Field Expeditions &amp; Data Collection</h2>
+
+    <div class="field-gallery">
+        <figure class="field-item">
+            <img src="images/NIOT_Nellore.gif" alt="Field expedition at NIOT, Nellore">
+            <figcaption>NIOT, Nellore</figcaption>
+        </figure>
+
+        <figure class="field-item">
+            <img src="images/Ariyaman_beach.gif" alt="Field expedition at Ariyaman Beach">
+            <figcaption>Ariyaman Beach</figcaption>
+        </figure>
+
+        <figure class="field-item">
+            <img src="images/ICGS_Mandapam.gif" alt="Field expedition at ICGS Mandapam">
+            <figcaption>ICGS Mandapam</figcaption>
+        </figure>
+    </div>
+</section>
 
 
 
