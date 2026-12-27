@@ -14,7 +14,25 @@
       "selected": 1,
       "award": "",
       "links": {
-         "pdf": "#"
+        "pdf": "#"
+      }
+    },
+    {
+      "title": "A class topper optimization-based approach to solve environment constrained economic dispatch problem for a microgrid system",
+      "authors": [
+        "Deepak Srivastava",
+        "Pankaj Kumar Choudhary",
+        "Dushmanta Kumar Das"
+      ],
+      "venue": "ICMACC 2022",
+      "year": 2022,
+      "publisher": "IEEE",
+      "doi": "10.1109/ICMACC54824.2022",
+      "thumbnail": "",
+      "selected": 0,
+      "award": "",
+      "links": {
+        "pdf": "https://ieeexplore.ieee.org/document/10093327"
       }
     }
   ]
